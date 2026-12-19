@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Style</title>
+</head>
+
+<body>
+    <h1>Add and Remove Style</h1>
+    <p id="para">This is paragraph</p>
+    <button class="add_style" onclick="addStyle()">Add style</button>
+    <button class="rem_style" onclick="removeStyle()">Remove style</button>
+
+
+    <script>
+        const para = document.getElementById("para");
+        // console.log(para);
+        function addStyle() {
+            para.style.fontSize = "2rem";
+            para.style.fontStyle = "italic";
+            para.style.color = 'blue';
+            para.style.fontWeight="bold";
+        }
+        function removeStyle() {
+            para.style.fontSize = "";
+            para.style.fontStyle = "";
+            para.style.color = '';
+        }
+
+    </script>
+</body>
+
+</html>

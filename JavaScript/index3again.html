@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canvas Event</title>
+</head>
+
+<body>
+    <canvas id="flag" height="300" width="400"></canvas>
+
+    <script>
+        let c = document.getElementById("flag");
+        // console.log(c);
+        let ctx = c.getContext("2d");
+
+        ctx.lineWidth = 3;
+        ctx.strokeStyle = 'black';
+        ctx.strokeRect(10, 10, 380, 280);
+
+        ctx.fillStyle = "green";
+        ctx.fillRect(12, 12, 376, 276);
+
+        let centerX = c.width / 2;
+        let centerY = c.height / 2;
+
+        ctx.beginPath();
+        ctx.arc(centerX, centerY, 80, 0, 2 * Math.PI, false);
+        ctx.fillStyle = "red";
+        ctx.fill();
+        ctx.stroke();
+
+    </script>
+</body>
+
+</html>

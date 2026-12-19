@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Programming Language</h1>
+    <div>
+        <label for="programe">
+            <input type="checkbox" name="program" id="" value="c">C
+        </label>
+        <label for="program">
+            <input type="checkbox" name="program" id="" value="java">Java
+        </label>
+    </div>
+
+
+    <script>
+        const programs = document.querySelectorAll("input[name=program]");
+        // console.log(program);
+        Array.from(programs).map(program => {
+            // console.log(program);
+            program.addEventListener('change', function (e) {
+                // console.log("checked");
+                if (e.target.checked) {
+                    // console.log("checked");
+                    console.log(e.target.value);
+                }
+            })
+        })
+
+    </script>
+</body>
+
+</html>

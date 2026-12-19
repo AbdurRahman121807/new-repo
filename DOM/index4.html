@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+        .active {
+            list-style: none;
+            padding: 20px;
+            font-size: bold;
+            color: red;
+            border: 5px solid navy;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>DOM</h1>
+    <div id="container">
+        <ul>
+            <li>BABA</li>
+            <li>MA</li>
+        </ul>
+    </div>
+
+
+    <script>
+        const container = document.querySelector("#container ul");
+        container.classList.add("active");
+        // container.classList.remove("active");
+        console.log(container);
+        const li = container.firstElementChild;
+        console.log(li);
+        li.innerText = 'SISTER';
+        container.appendChild(li);
+        const removeLi = document.getElementsByTagName('li')[0];
+        console.log(removeLi);
+        // container.removeChild(removeLi);
+        removeLi.remove();
+        const newIi = document.createElement("li");
+        newIi.innerText = "I Love You Ma";
+        container.appendChild(newIi);
+
+    </script>
+</body>
+
+</html>

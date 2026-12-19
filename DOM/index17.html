@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM event</title>
+</head>
+
+<body>
+    <h1>Clipboard event</h1>
+    <label for="name">Name:
+        <input type="text" name="name" id="name">
+    </label>
+    <h1 id="heading"></h1>
+
+    <script>
+        const input = document.querySelector("input");
+        const heading = document.getElementById("heading");
+
+        input.addEventListener("copy", function () {
+            console.log("You have copied");
+        })
+        input.addEventListener("cut", function () {
+            console.log("You have cut");
+        })
+        input.addEventListener("paste", function (e) {
+            heading.innerText = "You have pasted";
+        })
+
+
+    </script>
+</body>
+
+</html>

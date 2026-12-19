@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOM</title>
+</head>
+
+<body>
+
+
+
+    <script>
+        const h1 = document.createElement("h1");
+        let text;
+
+        let name = prompt("Enter your name");
+        if (name == null || name == '') {
+            text = "Name not found";
+        }
+        else {
+            text = name;
+        }
+        h1.innerText = text;
+        document.body.appendChild(h1);
+    </script>
+</body>
+
+</html>

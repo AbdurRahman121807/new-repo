@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 id="heading">DOM</h1>
+    <button id="cng_bg">Click me</button>
+
+    <p class="para">I love you</p>
+    <p class="para">I love you</p>
+    <p class="para">I love you</p>
+
+
+
+
+
+
+    <script>
+        document.getElementById("cng_bg").addEventListener('click', function (event) {
+            document.getElementById('heading').innerText = 'FOX';
+            console.log(event.type);
+        })
+
+
+        const allPara=document.getElementsByClassName("para");
+        console.log(allPara);
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        img {
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Image Slider</h1>
+    <button onclick="prev()">previous</button>
+    <img src="Imgs/img1.jpeg" alt="" height="300" width="400">
+    <button onclick="next()">next</button>
+
+    <script>
+        let photos = ["Imgs/img1.jpeg", "Imgs/img2.jpeg", "Imgs/img3.jpeg"];
+        // console.log(photos);
+        const imgTag = document.querySelector('img');
+        // console.log(imgTag);
+
+        let count = 0;
+
+        function next() {
+            count++;
+            if (count >= photos.length) {
+                count = 0;
+                imgTag.src = photos[count];
+            }
+            else {
+                imgTag.src = photos[count];
+            }
+        }
+
+        function prev() {
+            count--;
+            if (count < 0) {
+                count = photos.length - 1;
+                imgTag.src = photos[count];
+            }
+            else {
+                imgTag.src = photos[count];
+            }
+        }
+
+    </script>
+</body>
+
+</html>

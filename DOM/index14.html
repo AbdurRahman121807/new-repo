@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Event</title>
+</head>
+
+<body>
+    <h1>Mouse Event</h1>
+
+    <div style="height:300px;width: 300px;background-color: red; padding: 10px;" id="my_div" class="div1">
+        <h2>I am Div</h2>
+
+        <button class="btn">Button_1</button>
+        <button class="btn">Button_2</button>
+        <button class="btn">Button_3</button>
+    </div>
+
+    <script>
+        const div = document.querySelector("div");
+        // console.log(div);
+        div.addEventListener("click", function (event) {
+            // console.log("Click has occured");
+            // console.log(event.type);
+            // console.log(event.target.id);
+            // console.log(event.target.className);
+            // console.log(event.target.innerText);
+            // console.log(event.target.innerHTML);
+        })
+        div.addEventListener("dblclick", function () {
+            // console.log("Dblclick is occur");
+        })
+        div.addEventListener("mousedown", function () {
+            // console.log("Mousedown is occur");
+        })
+        div.addEventListener("mouseup", function () {
+            // console.log("Mouseup is occur");
+        })
+        div.addEventListener("mouseover", function () {
+            // console.log("Mouseover is occur");
+        })
+        div.addEventListener("mouseout", function () {
+            // console.log("Mouseout is occur");
+        })
+        div.addEventListener("mousemove", function (e) {
+            // console.log("Mousemove  is occur");
+            // console.log("clientX=", e.clientX + ",clientY=", e.clientY);
+            // console.log("OffsetX=", e.offsetX + ",OffsetY=", e.offsetY);
+        })
+
+
+        const btns=document.querySelectorAll(".btn");
+        // console.log(btns);
+        Array.from(btns).map(btn=>{
+            btn.addEventListener("click",function(event){
+                console.log(event.target.innerText+" is clicked");
+            })
+        })
+        
+
+    </script>
+</body>
+
+</html>

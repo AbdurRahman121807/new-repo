@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM events</title>
+</head>
+
+<body>
+    <h1>Keyboard object</h1>
+    <textarea name="message" id="message" rows="10" cols="30" placeholder="Write a message"></textarea>
+
+
+    <script>
+        const textArea = document.querySelector("textarea[name=message]");
+        // console.log(textArea);
+        textArea.addEventListener("keydown", function (e) {
+            // console.log(e.target.value);
+        });
+        textArea.addEventListener("keyup", function (e) {
+            // console.log(e.target.value);
+        });
+        textArea.addEventListener("keypress", function (e) {
+            // console.log(e.target.value);
+        });
+        textArea.addEventListener("change", function (e) {
+            // console.log(e.target.value);
+        });
+        textArea.addEventListener("keyup", function (e) {
+            console.log(e.key);
+        });
+        textArea.addEventListener("keyup", function (e) {
+            console.log(e.keyCode);
+            console.log(e.code);
+            console.log(e.repeat);
+            
+            
+        });
+
+
+    </script>
+</body>
+
+</html>

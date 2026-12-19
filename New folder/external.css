@@ -1,0 +1,24 @@
+*{
+    color: red;
+}
+    h1 {
+  color: aqua;
+}
+.blog {
+  margin: 10px;
+  background-color: antiquewhite;
+  border: 10px solid teal;
+  padding: 10px;
+  box-shadow: 5px 5px 3px red;
+ 
+}
+.art {
+  height: 500px;
+  color: palevioletred;
+  background-color: blanchedalmond;
+  border: 5px solid red;
+  padding: 5px;
+  background-image: url("images/bgImage.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}

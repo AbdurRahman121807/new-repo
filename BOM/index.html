@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOM event</title>
+</head>
+
+<body>
+    <h1>BOM object</h1>
+    <div class="location_div">
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+        <p></p>
+    </div>
+    <button id="visit">Next page</button>
+
+    <script>
+        console.clear();
+        // console.log(window.location.href);
+        // console.log(location.protocol);
+        // console.log(location.pathname);
+        // console.log(location.port);
+        // console.log(location.hostname);
+        const div = document.querySelector(".location_div");
+        // console.log(div);
+        const p1 = div.children[0];
+        // console.log(p1);
+        p1.innerText = location.href;
+        const p2 = p1.nextElementSibling;
+        // console.log(p2);
+        p2.innerText = location.protocol;
+        const p3 = p2.nextElementSibling;
+        p3.innerText = location.hostname;
+        const p4 = p3.nextElementSibling;
+        p4.innerText = location.port;
+        const p5 = p4.nextElementSibling;
+        p5.innerText = location.pathname;
+
+        const visit = document.getElementById("visit");
+        visit.addEventListener("click", function () {
+            location.assign("http://www.google.com");
+            // location.href = "http://www.google.com";
+            // window.open("http://www.google.com","_blank");
+        })
+
+    </script>
+</body>
+
+</html>

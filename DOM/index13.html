@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM events</title>
+</head>
+
+<body style="height: 150vh;">
+    <h1>Load,Unload,Scroll,Toggle</h1>
+
+    <details>
+        <summary>Abdur Rahman</summary>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis quasi deleniti cupiditate recusandae
+            repudiandae sint odit nostrum fugiat quisquam quaerat, aperiam numquam reprehenderit aspernatur praesentium
+            sunt? Porro fugiat debitis accusamus, saepe quam eius dignissimos facilis neque. Dolores provident at enim
+            incidunt, sed, quasi aliquid sit vero animi sequi ut omnis.</p>
+    </details>
+
+
+    <script>
+        window.addEventListener("load", function () {
+            console.log("Loaded");
+        });
+        window.addEventListener("unload", function () {
+            console.log("UnLoaded");
+        });
+        window.addEventListener("scroll", function () {
+            console.log("Scrolled");
+        });
+        window.addEventListener("resize", function () {
+            // console.log("Screen are resizing");
+            const width = window.outerWidth;
+            const height = window.outerHeight;
+            console.log(`Height:${height} and Width:${width}`);
+
+        });
+        const details = document.querySelector("details");
+        details.addEventListener("toggle", function () {
+            console.log("Toggle");
+        })
+    </script>
+</body>
+
+</html>

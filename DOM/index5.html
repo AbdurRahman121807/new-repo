@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>DOM</h1>
+    <div class="student_list">
+        <li class="student_A">Student 1</li>
+        <li class="student_B">Student 2</li>
+        <li class="student_C">Student 3</li>
+    </div>
+
+    <script>
+        // const studentList = document.querySelector(".student_list");
+        // console.log(studentList);
+        // const student_A = studentList.children[1];
+        // const student_A = studentList.querySelector(".student_A")
+
+        // const studentA = document.querySelector("li");
+        // const studentList = studentA.parentElement;
+
+
+        // const studentA = document.querySelector("li");
+        // const studentB = studentA.nextElementSibling;
+        // const studentC = studentB.nextElementSibling;
+
+        const studentC = document.querySelectorAll("li")[2];
+        const studentList = studentC.parentElement;
+        const studentB = studentC.previousElementSibling;
+        const studentA = studentB.previousElementSibling;
+        console.log(studentList);
+        console.log(studentC);
+        console.log(studentB);
+        console.log(studentA);
+
+
+
+
+    </script>
+</body>
+
+</html>

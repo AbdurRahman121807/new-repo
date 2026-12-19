@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canvas</title>
+</head>
+
+<body>
+    <h1>Canvas property</h1>
+    <canvas id="myCanvas" width="400" height="300">
+
+    </canvas>
+
+    <script>
+        let c = document.getElementById("myCanvas");
+        // console.log(c);
+        var ctx = c.getContext("2d");
+
+        ctx.lineWidth = 3;
+        ctx.strokeStyle = "black";
+        ctx.strokeRect(10, 10, 380, 280);
+
+        ctx.fillStyle = "green";
+        ctx.fillRect(12, 12, 376, 276);
+
+        let centerX = c.width / 2;
+        let centerY = c.height / 2;
+
+        ctx.beginPath();
+        ctx.arc(centerX, centerY, 80, 0, 2 * Math.PI, false);
+        ctx.fillStyle = "red";
+        ctx.fill();
+        ctx.stroke();
+    </script>
+</body>
+
+</html>

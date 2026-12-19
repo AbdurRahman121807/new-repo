@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+
+<body>
+    <h1>Control Audio/Video</h1>
+    <video width="400" height="300" controls>
+        <source src="./Audio/Video/video.mp4" type="video/mp4">
+    </video>
+
+    <script>
+        let video = document.querySelector("video");
+        // console.log(video);
+        video.addEventListener("canplay", function () {
+            console.log("canplay");
+        })
+        video.addEventListener("play", function () {
+            console.log("play");
+        })
+        video.addEventListener("pause", function (event) {
+            console.log("Pause");
+        })
+        video.addEventListener("playing", function (event) {
+            console.log("Playing");
+        })
+        video.addEventListener("volumechange", function (event) {
+            console.log("VolumeChange");
+        })
+        video.addEventListener("ended", function (event) {
+            console.log("Thanks for watching");
+        })
+        
+        
+
+    </script>
+</body>
+
+</html>

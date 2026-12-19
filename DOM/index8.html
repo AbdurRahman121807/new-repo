@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Listener</title>
+</head>
+
+<body>
+    <h1 id="event">My button has not clicked</h1>
+
+    <button class="myButton">Button_1</button>
+    <button class="myButton">Button_2</button>
+    <button class="myButton">Button_3</button>
+
+    <script>
+        const eventOccur = document.getElementById("event");
+        //    console.log(eventOccur);
+
+        let length = document.querySelectorAll(".myButton").length;
+        console.log(length);
+        
+        for (let i = 0; i < length; i++) {
+            document.querySelectorAll(".myButton")[i].addEventListener('click', function () {
+                eventOccur.innerText = this.innerText + " has clicked";
+            })
+        }
+
+
+    </script>
+</body>
+
+</html>

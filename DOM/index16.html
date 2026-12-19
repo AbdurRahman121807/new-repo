@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM events</title>
+</head>
+
+<body>
+    <h1>Focus Event</h1>
+    <label for="name">Name:
+        <input type="text" name="name" id="name">
+    </label>
+
+
+    <script>
+        const input = document.querySelector("input");
+        // console.log(input);
+        input.addEventListener("focus", function () {
+            console.log("Input field is on focus");
+        })
+        input.addEventListener("focusout", function () {
+            console.log("Input field is out of focus");
+        })
+        input.addEventListener("focusin", function () {
+            console.log("Focusin is occur");
+        })
+        input.addEventListener("blur", function () {
+            console.log("Blur is occur");
+        })
+    </script>
+</body>
+
+</html>

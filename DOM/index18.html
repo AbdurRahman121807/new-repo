@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM event</title>
+</head>
+
+<body>
+    <h1>Drag event</h1>
+
+    <div id="container" style="height: 200px; width: 300px; background-color: red;">
+
+    </div>
+    <p id="para" draggable="true">I am Paragraph</p>
+
+    <script>
+        const div = document.getElementById("container");
+        // console.log(div);
+        const p = document.getElementById("para");
+        // console.log(para);
+
+        p.addEventListener("dragstart",function(event){
+            // console.log("Drag start");
+            event.dataTransfer.setData("Text",event.target.id);   
+        })
+        div.addEventListener("dragover",function(event){
+            event.preventDefault();  
+        })
+        div.addEventListener("drop",function(event){
+            let id=event.dataTransfer.getData("Text");
+            // console.log(id);
+            div.appendChild(document.querySelector("#"+id));
+        })
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOM</title>
+</head>
+
+<body>
+    <h1>BOM timing method</h1>
+    <button class="save_btn">Save</button>
+    <p class="message"></p>
+
+    <script>
+        const saveBtn = document.querySelector(".save_btn");
+        const message = document.querySelector(".message");
+        saveBtn.addEventListener("click", startClock);
+        //     message.innerText = "Registration successfully";
+
+        //     setTimeout(() => {
+        //         message.innerText = '';
+        //     }, 3000);
+        ;
+
+        function startClock() {
+            let date = new Date();
+            let hour = date.getHours();
+            let minute = date.getMinutes();
+            let second = date.getSeconds();
+
+            minute = formatTime(minute);
+            second = formatTime(second);
+            
+            let time = hour + ":" + minute + ":" + second;
+
+
+
+            message.innerText = time;
+            setInterval(startClock, 1000);
+        }
+
+        function formatTime(value) {
+            if (value < 10) {
+                value = "0" + value;
+            }
+            return value;
+        }
+
+
+    </script>
+</body>
+
+</html>

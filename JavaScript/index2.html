@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Error Handle</title>
+</head>
+
+<body>
+    <h1>Error Handling</h1>
+
+    <p>Enter a digit between (5-10):</p>
+    <input type="number" name="number" id="numberField">
+    <button id="check">Check</button>
+
+
+    <script>
+        document.querySelector("#check").addEventListener("click", function () {
+            // console.log("Check button is clicked");
+            let number = document.querySelector("#numberField").value;
+            // console.log(number);
+
+            try {
+                if (number > 10 || number < 5) {
+                    throw "Enter a right value"
+                }
+            } catch (err) {
+                console.log(err);
+            }
+            finally {
+                console.log("The number is :" + number);
+            }
+        })
+
+
+    </script>
+</body>
+
+</html>
